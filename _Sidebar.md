@@ -1,6 +1,6 @@
 PASTA Storyboard
 
-01. [Login](www.google.com)
+01. [Login](https://github.com/JonScott20/JonScott20.github.io/wiki/Login)
 02. [Create Account](www.google.com)
 03. [Empty Home Page](www.google.com)
 04. [Calendar](www.google.com)

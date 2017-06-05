@@ -1,6 +1,6 @@
 PASTA Storyboard
 
-00. [Group Members](https://github.com/JonScott20/JonScott20.github.io/wiki)
+00. [Group Members](https://github.com/JonScott20/JonScott20.github.io/wiki/Group-Members)
 01. [Login](https://github.com/JonScott20/JonScott20.github.io/wiki/Login)
 02. [Create Account](https://github.com/JonScott20/JonScott20.github.io/wiki/Create-Account)
 03. [Empty Home Page](https://github.com/JonScott20/JonScott20.github.io/wiki/Empty-Home-Page)
